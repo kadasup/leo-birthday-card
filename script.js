@@ -107,7 +107,7 @@ function handleWishClick(wish, el) {
                 <div style="position: relative; width: 280px; height: 350px; margin: 20px auto; border-radius: 15px; overflow: hidden; border: 4px solid var(--neon-blue); background: #000;">
                     <img src="${resultImg}" style="width: 100%; height: 100%; object-fit: contain;">
                 </div>
-                <p>${isNose ? '這鼻子... 充滿了紅字的藝術感！' : '這對耳環真的太閃了，時尚時尚最時尚！'}</p>
+                <p>${isNose ? '這鼻子... 帥到掉渣！' : '這對耳環真的太閃了，時尚時尚最時尚！'}</p>
             `;
             modal.classList.remove('hidden');
             break;
@@ -140,7 +140,7 @@ function handleWishClick(wish, el) {
             ball.style.transform = 'translate(200px, -500px) rotate(360deg)';
             ball.style.opacity = '0';
             setTimeout(() => {
-                showModal('🏀 投籃失敗', '球投得太高，直接飛到隔壁班教室撞到校長了！快跑！');
+                showModal('🏀 投籃失敗', '球投得太高，直接被老爸蓋火鍋！');
                 ball.style.transform = 'translate(0, 0) rotate(0)';
                 ball.style.opacity = '1';
             }, 1000);
@@ -158,7 +158,7 @@ function handleWishClick(wish, el) {
             break;
 
         default:
-            showModal(wish.name, `這個願望「${wish.name}」已經加入排隊清單，預計 2099 年實現！<br>😂`);
+            showModal(wish.name, `這個願望「${wish.name}」已經加入排隊清單，預計 2999 年實現！<br>😂`);
     }
 }
 
