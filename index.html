@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>15歲生日快樂！互動賀卡</title>
+    <link rel="stylesheet" href="style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Noto+Sans+TC:wght@400;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div id="loader">
+        <div class="glitch" data-text="LOADING SYSTEM...">LOADING SYSTEM...</div>
+    </div>
+
+    <main id="app" class="hidden">
+        <section class="hero-section">
+            <div class="avatar-container">
+                <div class="scan-line"></div>
+                <img src="avatar.jpg" alt="生日主角" id="avatar">
+                <div class="noise"></div>
+            </div>
+            <h1 class="glitch-title" data-text="HAPPY BIRTHDAY">HAPPY BIRTHDAY</h1>
+            <p class="subtitle">2011.01.14 - 2026.01.14</p>
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <span class="label">地球冒險天數</span>
+                    <span id="days-lived" class="value">5479</span>
+                </div>
+                <div class="stat-card">
+                    <span class="label">等級</span>
+                    <span class="value">LV. 15</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="wishlist-section">
+            <h2 class="section-title">願望清單 (點點看有驚喜)</h2>
+            <div id="wishlist-container" class="wishlist-grid">
+                <!-- 由 JS 動態生成 -->
+            </div>
+        </section>
+
+        <section class="blessing-section">
+            <div class="card">
+                <h3>生日祝福</h3>
+                <p>給 15 歲的你，會考加油！</p>
+                <p>健康平安、未來股票大漲、傳說對決場場上璀璨！</p>
+                <div class="signature">-- 你的最強後盾 (老爸、老媽)</div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 特效容器 -->
+    <div id="fx-container"></div>
+
+    <!-- 彈窗 -->
+    <div id="modal" class="modal hidden">
+        <div class="modal-content">
+            <span id="modal-close" class="close">&times;</span>
+            <div id="modal-body"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
